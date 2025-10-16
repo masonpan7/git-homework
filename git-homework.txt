@@ -1,2 +1,3 @@
 Git is the version control system tool you use that tracks changes in your code and Github is a cloud platform where you can store your code in repositories
 Git add <file> adds a specific file to the staging point, git add . adds all changes in your current directory to the staging point, and git add -A adds the whole repository to the staging area
+Git push pushes/moves your code to your local respository, and git pull pulls/downloads changes from a remote repositories to your local branch
