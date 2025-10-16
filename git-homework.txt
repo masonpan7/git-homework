@@ -1,0 +1,1 @@
+Git is the version control system tool you use that tracks changes in your code and Github is a cloud platform where you can store your code in repositories
